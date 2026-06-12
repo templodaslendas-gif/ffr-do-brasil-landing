@@ -96,14 +96,14 @@ export function Contato() {
           {/* Left — heading + trust */}
           <SectionReveal>
             <div className="lg:pt-2">
-              <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+              <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
                 Contato
               </p>
-              <h2 id="contato-heading" className="font-bold leading-tight tracking-tight mb-4 text-ffr-white"
-                style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}>
+              <h2 id="contato-heading" className="font-bold leading-tight tracking-tight mb-5 text-ffr-white"
+                style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}>
                 Vamos construir algo juntos?
               </h2>
-              <p className="text-white/50 text-base md:text-lg leading-relaxed mb-10">
+              <p className="text-white/55 text-base md:text-lg leading-relaxed mb-10">
                 Preencha o formulário e receberemos sua solicitação pelo WhatsApp.{' '}
                 <span className="text-white/75">Fazemos um diagnóstico gratuito antes de qualquer proposta.</span>
               </p>
@@ -151,6 +151,7 @@ export function Contato() {
                         Nome <span className="text-ffr-gold/60">*</span>
                       </label>
                       <input id="f-nome" type="text" placeholder="Seu nome"
+                        autoComplete="name"
                         value={form.nome} onChange={update('nome')}
                         className={cn(field, errors.nome && fieldErr)} />
                     </div>
@@ -159,6 +160,7 @@ export function Contato() {
                         WhatsApp <span className="text-ffr-gold/60">*</span>
                       </label>
                       <input id="f-whatsapp" type="tel" placeholder="(00) 00000-0000"
+                        autoComplete="tel"
                         value={form.whatsapp} onChange={update('whatsapp')}
                         className={cn(field, errors.whatsapp && fieldErr)} />
                     </div>
@@ -167,6 +169,7 @@ export function Contato() {
                   <div>
                     <label htmlFor="f-empresa" className={label}>Empresa</label>
                     <input id="f-empresa" type="text" placeholder="Nome da empresa (opcional)"
+                      autoComplete="organization"
                       value={form.empresa} onChange={update('empresa')}
                       className={field} />
                   </div>

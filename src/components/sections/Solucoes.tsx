@@ -55,17 +55,17 @@ export function Solucoes() {
         {/* Heading — centralizado */}
         <SectionReveal>
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
               As Soluções
             </p>
             <h2
               id="solucoes-heading"
-              className="font-bold leading-tight tracking-tight mb-4 text-ffr-white"
-              style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}
+              className="font-bold leading-tight tracking-tight mb-5 text-ffr-white"
+              style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}
             >
               Transformamos cada dor em resultado
             </h2>
-            <p className="text-white/50 text-base md:text-lg leading-relaxed">
+            <p className="text-white/55 text-base md:text-lg leading-relaxed">
               Da presença digital ao sistema sob medida —{' '}
               <span className="text-white/75">
                 tecnologia integrada para empresas que crescem com consistência.

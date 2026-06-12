@@ -86,9 +86,16 @@ export function Footer() {
           <p className="text-xs text-white/25">
             © {CURRENT_YEAR} FFR do Brasil Technology. Todos os direitos reservados.
           </p>
-          <p className="text-xs text-white/20">
-            Tecnologia brasileira de alto nível.
-          </p>
+          <div className="flex items-center gap-4">
+            <a
+              href="/politica-de-privacidade"
+              className="text-xs text-white/25 hover:text-white/50 transition-colors duration-200"
+            >
+              Política de Privacidade
+            </a>
+            <span className="text-white/[0.08] text-xs select-none" aria-hidden="true">·</span>
+            <span className="text-xs text-white/20">Tecnologia brasileira de alto nível.</span>
+          </div>
         </div>
       </div>
     </footer>

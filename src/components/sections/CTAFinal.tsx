@@ -73,7 +73,7 @@ export function CTAFinal() {
             <h2
               id="cta-heading"
               className="font-bold leading-[1.06] tracking-tight text-ffr-white mb-6"
-              style={{ fontSize: 'clamp(2rem, 5vw, 3.75rem)' }}
+              style={{ fontSize: 'clamp(2.125rem, 5.5vw, 4.5rem)' }}
             >
               Sua empresa não precisa{' '}
               <span
@@ -88,7 +88,7 @@ export function CTAFinal() {
 
           <SectionReveal delay={180}>
             <p
-              className="text-white/52 leading-relaxed mb-10 mx-auto"
+              className="text-white/58 leading-relaxed mb-10 mx-auto"
               style={{ fontSize: 'clamp(1rem, 1.8vw, 1.2rem)', maxWidth: '42rem' }}
             >
               Com a estratégia certa, tecnologia bem aplicada e uma presença premium, seu negócio
@@ -102,12 +102,10 @@ export function CTAFinal() {
           <SectionReveal delay={280}>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
               <Button
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contato"
                 variant="primary"
                 size="lg"
-                aria-label="Começar meu projeto"
+                aria-label="Ir para o formulário de contato"
               >
                 Começar meu projeto
                 <ArrowRight size={17} />

@@ -21,11 +21,11 @@ interface ButtonProps {
 const variants: Record<Variant, string> = {
   primary:
     'bg-ffr-green text-white font-semibold hover:bg-green-400 ' +
-    'shadow-[0_0_20px_rgba(0,156,59,0.25)] hover:shadow-[0_0_32px_rgba(0,156,59,0.45)] ' +
+    'shadow-[0_0_20px_rgba(0,156,59,0.28)] hover:shadow-[0_0_44px_rgba(0,156,59,0.55)] ' +
     'active:scale-[0.97]',
   outline:
     'border border-ffr-green text-ffr-green hover:bg-ffr-green/10 ' +
-    'active:scale-[0.97]',
+    'hover:shadow-[0_0_22px_rgba(0,156,59,0.12)] active:scale-[0.97]',
   ghost:
     'text-white/60 hover:text-white hover:bg-white/5 active:scale-[0.97]',
 }

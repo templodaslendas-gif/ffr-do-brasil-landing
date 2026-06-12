@@ -53,17 +53,17 @@ export function Problema() {
         {/* Heading */}
         <SectionReveal>
           <div className="max-w-2xl mb-16">
-            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
               O Problema
             </p>
             <h2
               id="problema-heading"
-              className="font-bold leading-tight tracking-tight mb-4 text-ffr-white"
-              style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}
+              className="font-bold leading-tight tracking-tight mb-5 text-ffr-white"
+              style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}
             >
               Reconhece algum desses cenários?
             </h2>
-            <p className="text-white/50 text-base md:text-lg leading-relaxed">
+            <p className="text-white/55 text-base md:text-lg leading-relaxed">
               A maioria das empresas brasileiras perde dinheiro e clientes por falta de{' '}
               <span className="text-white/75">tecnologia aplicada ao negócio real.</span>
             </p>

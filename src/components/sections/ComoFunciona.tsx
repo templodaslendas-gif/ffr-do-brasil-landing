@@ -28,17 +28,17 @@ export function ComoFunciona() {
         {/* Heading */}
         <SectionReveal>
           <div className="max-w-2xl mb-16">
-            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
               Como Funciona
             </p>
             <h2
               id="como-funciona-heading"
-              className="font-bold leading-tight tracking-tight mb-4 text-ffr-white"
-              style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}
+              className="font-bold leading-tight tracking-tight mb-5 text-ffr-white"
+              style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}
             >
               Do diagnóstico ao lançamento
             </h2>
-            <p className="text-white/50 text-base md:text-lg leading-relaxed">
+            <p className="text-white/55 text-base md:text-lg leading-relaxed">
               Um processo claro e estruturado para que você saiba{' '}
               <span className="text-white/75">exatamente o que acontece em cada etapa.</span>
             </p>

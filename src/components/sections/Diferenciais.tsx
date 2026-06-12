@@ -82,17 +82,17 @@ export function Diferenciais() {
         {/* Heading — centralizado */}
         <SectionReveal>
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
               Diferenciais
             </p>
             <h2
               id="diferenciais-heading"
-              className="font-bold leading-tight tracking-tight mb-4 text-ffr-white"
-              style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}
+              className="font-bold leading-tight tracking-tight mb-5 text-ffr-white"
+              style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}
             >
               Por que escolher a FFR
             </h2>
-            <p className="text-white/50 text-base md:text-lg leading-relaxed">
+            <p className="text-white/55 text-base md:text-lg leading-relaxed">
               Não somos mais uma agência de sites.{' '}
               <span className="text-white/75">
                 Somos parceiros tecnológicos comprometidos com o seu crescimento.

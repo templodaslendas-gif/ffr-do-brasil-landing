@@ -47,13 +47,13 @@ export function Sobre() {
           {/* Left — description */}
           <SectionReveal>
             <div>
-              <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+              <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
                 Sobre
               </p>
               <h2
                 id="sobre-heading"
                 className="font-bold leading-tight tracking-tight mb-6 text-ffr-white"
-                style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}
+                style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}
               >
                 Tecnologia com visão de negócio
               </h2>

@@ -29,13 +29,13 @@ export function FAQ() {
 
         <SectionReveal>
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-4">
+            <p className="text-[0.68rem] text-ffr-green/70 uppercase tracking-[0.28em] mb-3">
               Perguntas Frequentes
             </p>
             <h2
               id="faq-heading"
               className="font-bold leading-tight tracking-tight text-ffr-white"
-              style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)' }}
+              style={{ fontSize: 'clamp(1.875rem, 4vw, 3rem)' }}
             >
               Tire suas dúvidas
             </h2>

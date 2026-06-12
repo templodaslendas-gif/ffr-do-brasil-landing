@@ -39,14 +39,14 @@ export function Video() {
         <SectionReveal delay={100}>
           {/* Video container — aspect 16/9 */}
           <div
-            className="aspect-video relative rounded-2xl overflow-hidden border border-white/[0.07] group cursor-pointer"
+            className="aspect-video relative rounded-2xl overflow-hidden border border-white/[0.07]"
             style={{
               background:
                 'linear-gradient(135deg, rgba(0,5,20,0.95) 0%, rgba(0,39,118,0.18) 50%, rgba(0,156,59,0.10) 100%)',
               boxShadow: '0 0 80px rgba(0,156,59,0.08), 0 0 40px rgba(0,39,118,0.08)',
             }}
             role="img"
-            aria-label="Vídeo institucional — em breve"
+            aria-label="Área reservada para vídeo institucional da FFR do Brasil Technology"
           >
             {/* Dot grid overlay */}
             <div
@@ -58,9 +58,7 @@ export function Video() {
             />
 
             {/* Outer glow ring */}
-            <div
-              className="absolute inset-6 rounded-xl border border-ffr-green/[0.08] transition-all duration-500 group-hover:border-ffr-green/[0.18] group-hover:shadow-[0_0_60px_rgba(0,156,59,0.10)]"
-            />
+            <div className="absolute inset-6 rounded-xl border border-ffr-green/[0.08]" />
 
             {/* Center content */}
             <div className="absolute inset-0 flex flex-col items-center justify-center gap-5">
@@ -68,17 +66,14 @@ export function Video() {
               <div
                 className="
                   w-16 h-16 md:w-20 md:h-20 rounded-full
-                  border-2 border-ffr-green/40 bg-ffr-green/[0.10]
+                  border-2 border-ffr-green/30 bg-ffr-green/[0.07]
                   flex items-center justify-center
-                  transition-all duration-300
-                  group-hover:bg-ffr-green/[0.18] group-hover:border-ffr-green/70
-                  group-hover:shadow-[0_0_40px_rgba(0,156,59,0.30)]
                 "
                 aria-hidden="true"
               >
                 <Play
                   size={24}
-                  className="text-ffr-green ml-0.5 md:w-7 md:h-7 transition-transform duration-300 group-hover:scale-110"
+                  className="text-ffr-green/70 ml-0.5 md:w-7 md:h-7"
                   fill="currentColor"
                 />
               </div>

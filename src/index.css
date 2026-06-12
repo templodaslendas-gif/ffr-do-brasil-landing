@@ -70,8 +70,14 @@ body {
   background: #0A0A0A;
 }
 ::-webkit-scrollbar-thumb {
-  background: #009C3B;
+  background: linear-gradient(180deg, #009C3B 0%, #002776 100%);
   border-radius: 2px;
+}
+
+/* Select options — dark theme */
+select option {
+  background-color: #0A0A0A;
+  color: #FAFAFA;
 }
 
 /* Seleção de texto */
@@ -112,6 +118,16 @@ body {
 .delay-600 { animation-delay: 0.6s; }
 .delay-700 { animation-delay: 0.7s; }
 .delay-800 { animation-delay: 0.8s; }
+
+/* C1 — Scroll offset para header fixo (h-16 mobile / h-20 desktop) */
+section[id] {
+  scroll-margin-top: 4rem;
+}
+@media (min-width: 768px) {
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+}
 
 /* Redução de animações */
 @media (prefers-reduced-motion: reduce) {

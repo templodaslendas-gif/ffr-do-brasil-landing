@@ -14,7 +14,7 @@ export function SectionReveal({
   children,
   className,
   delay,
-  threshold = 0.12,
+  threshold = 0.08,
 }: SectionRevealProps) {
   const reducedMotion = useReducedMotion()
   const [ref, isVisible] = useIntersectionObserver<HTMLDivElement>({ threshold })
