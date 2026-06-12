@@ -106,23 +106,27 @@ export const HOW_IT_WORKS = [
 
 export const FAQ_ITEMS = [
   {
-    question: 'Quanto tempo leva para criar um site ou sistema?',
-    answer: 'Depende da complexidade. Um site institucional premium leva de 7 a 15 dias úteis. Sistemas e apps sob medida têm prazo definido após o diagnóstico, geralmente entre 30 e 90 dias.',
+    question: 'Vocês criam apenas sites?',
+    answer: 'Não. Sites são apenas uma das nossas entregas. Também desenvolvemos sistemas sob medida, automações com n8n e WhatsApp, dashboards, integrações com IA e aplicações web completas para qualquer segmento.',
   },
   {
-    question: 'Vocês atendem empresas de qualquer segmento?',
-    answer: 'Sim. Atendemos empresas de todos os segmentos — do comércio local à indústria. O que importa é que você quer crescer no digital com seriedade.',
+    question: 'Vocês fazem sistemas e apps?',
+    answer: 'Sim. Desenvolvemos sistemas web sob medida: gestão de clientes, controle de processos, portais corporativos, plataformas SaaS e apps para negócios de todos os segmentos.',
   },
   {
-    question: 'Preciso ter CNPJ para contratar?',
-    answer: 'Não. Atendemos tanto pessoas jurídicas quanto profissionais autônomos e empreendedores individuais.',
+    question: 'Vocês fazem automações?',
+    answer: 'Sim. Criamos fluxos automáticos com n8n, WhatsApp Business API e integrações entre sistemas. Automatizamos atendimento, cobranças, relatórios e processos que hoje consomem tempo da sua equipe.',
   },
   {
-    question: 'Vocês fazem manutenção após a entrega?',
-    answer: 'Sim. Oferecemos evolução contínua após a publicação. Podemos acompanhar seu projeto com planos mensais de suporte, atualizações e melhorias.',
+    question: 'Posso contratar apenas uma landing page?',
+    answer: 'Sim. Cada serviço tem orçamento e escopo próprio. Você pode contratar uma landing page isolada ou qualquer outro serviço sem obrigatoriedade de pacote.',
   },
   {
-    question: 'Posso ver projetos reais de vocês?',
-    answer: 'Os projetos demonstrativos exibidos no portfólio representam nossa capacidade técnica. Entre em contato para conversar sobre cases específicos.',
+    question: 'Vocês atendem empresas pequenas?',
+    answer: 'Sim. Atendemos desde empreendedores individuais até empresas de médio porte. O que importa não é o tamanho atual, mas a intenção de crescer com tecnologia e profissionalismo.',
+  },
+  {
+    question: 'Posso evoluir o projeto depois?',
+    answer: 'Sim, e isso é um dos nossos diferenciais. Entregamos projetos construídos para escalar. Você pode adicionar funcionalidades e evoluir conforme o negócio cresce, sem refazer do zero.',
   },
 ] as const
