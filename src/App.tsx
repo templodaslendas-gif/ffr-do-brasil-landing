@@ -1,6 +1,9 @@
 import './styles/animations.css'
 import { Header } from './components/layout/Header'
 import { Footer } from './components/layout/Footer'
+import { Hero } from './components/sections/Hero'
+import { Problema } from './components/sections/Problema'
+import { Solucoes } from './components/sections/Solucoes'
 import { SectionReveal } from './components/ui/SectionReveal'
 import { cn } from './lib/utils'
 
@@ -46,9 +49,6 @@ function SectionPlaceholder({ id, label, minHeight = 'min-h-[60vh]', first }: Pl
 }
 
 const SECTIONS: PlaceholderProps[] = [
-  { id: 'hero',          label: 'Hero Cinematográfico',   minHeight: 'min-h-screen', first: true },
-  { id: 'problema',      label: 'Problema'                },
-  { id: 'solucoes',      label: 'Soluções'                },
   { id: 'portfolio',     label: 'Portfólio'               },
   { id: 'como-funciona', label: 'Como Funciona'           },
   { id: 'diferenciais',  label: 'Diferenciais'            },
@@ -64,6 +64,9 @@ function App() {
     <div className="min-h-screen bg-ffr-black text-ffr-white">
       <Header />
       <main>
+        <Hero />
+        <Problema />
+        <Solucoes />
         {SECTIONS.map(s => (
           <SectionPlaceholder key={s.id} {...s} />
         ))}
