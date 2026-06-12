@@ -33,16 +33,14 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between h-16 md:h-20">
 
         {/* Logo */}
-        <a href="#" className="flex flex-col leading-none group" aria-label="FFR do Brasil Technology">
-          <span
-            className="text-[1.6rem] font-bold tracking-tight text-ffr-green transition-all duration-300 group-hover:text-green-400"
-            style={{ textShadow: '0 0 18px rgba(0,156,59,0.45)' }}
-          >
-            FFR
-          </span>
-          <span className="text-[0.6rem] text-white/35 tracking-[0.22em] uppercase -mt-0.5">
-            do Brasil Technology
-          </span>
+        <a href="#" aria-label="FFR do Brasil Technology — Página inicial">
+          <img
+            src="/brand/logo-ffr.png"
+            alt="FFR do Brasil Technology"
+            className="h-9 md:h-11 w-auto transition-opacity duration-200 hover:opacity-85"
+            width="44"
+            height="44"
+          />
         </a>
 
         {/* Desktop nav */}

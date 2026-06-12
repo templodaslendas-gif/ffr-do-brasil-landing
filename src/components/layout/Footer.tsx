@@ -13,17 +13,13 @@ export function Footer() {
 
           {/* Brand */}
           <div className="flex flex-col gap-4">
-            <div className="flex flex-col leading-none">
-              <span
-                className="text-2xl font-bold text-ffr-green"
-                style={{ textShadow: '0 0 16px rgba(0,156,59,0.4)' }}
-              >
-                FFR
-              </span>
-              <span className="text-[0.6rem] text-white/30 tracking-[0.22em] uppercase mt-0.5">
-                do Brasil Technology
-              </span>
-            </div>
+            <img
+              src="/brand/logo-ffr.png"
+              alt="FFR do Brasil Technology"
+              className="h-14 w-auto"
+              width="56"
+              height="56"
+            />
             <p className="text-sm text-white/45 leading-relaxed max-w-[260px]">
               {COMPANY.slogan}
             </p>
@@ -88,7 +84,7 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-4">
             <a
-              href="/politica-de-privacidade"
+              href="/politica-de-privacidade.html"
               className="text-xs text-white/25 hover:text-white/50 transition-colors duration-200"
             >
               Política de Privacidade
